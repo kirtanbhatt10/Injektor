@@ -1,4 +1,4 @@
-<div align="center">
+<div align="right">
 
 <img src="docs/images/social-preview.png" alt="Injektor: controlled prompt-injection and jailbreak checks for LLM apps" width="100%">
 
